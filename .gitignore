@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env
+.env.local
+*.tsbuildinfo
+.DS_Store
+
+# audit artifacts stay local
+analysis/screens
